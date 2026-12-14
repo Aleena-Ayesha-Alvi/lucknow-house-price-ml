@@ -1,0 +1,184 @@
+{
+  "best_model": "Ridge regression",
+  "comparison": [
+    {
+      "model": "Ridge regression",
+      "cv_mape_pct": 6.66,
+      "test_mape_pct": 6.78,
+      "test_mae_lakh": 7.8,
+      "test_rmse_lakh": 10.83,
+      "test_r2": 0.9603,
+      "train_seconds": 0.2
+    },
+    {
+      "model": "Random forest",
+      "cv_mape_pct": 11.18,
+      "test_mape_pct": 11.12,
+      "test_mae_lakh": 12.96,
+      "test_rmse_lakh": 19.83,
+      "test_r2": 0.8669,
+      "train_seconds": 10.5
+    },
+    {
+      "model": "XGBoost",
+      "cv_mape_pct": 7.97,
+      "test_mape_pct": 8.03,
+      "test_mae_lakh": 9.33,
+      "test_rmse_lakh": 13.33,
+      "test_r2": 0.9399,
+      "train_seconds": 2.0
+    }
+  ],
+  "interval_ratio": [
+    0.8963,
+    1.1101
+  ],
+  "cleaning_report": {
+    "rows_in": 4040,
+    "duplicates_removed": 40,
+    "area_unit_fixes": 25,
+    "price_outliers_removed": 16,
+    "missing_values_imputed": 577,
+    "rows_out": 3984
+  },
+  "n_train": 3187,
+  "n_test": 797,
+  "feature_importance": [
+    {
+      "feature": "log_area",
+      "importance": 0.5095
+    },
+    {
+      "feature": "locality",
+      "importance": 0.2761
+    },
+    {
+      "feature": "zone",
+      "importance": 0.0828
+    },
+    {
+      "feature": "property_type",
+      "importance": 0.0681
+    },
+    {
+      "feature": "age_years",
+      "importance": 0.037
+    },
+    {
+      "feature": "amenities_count",
+      "importance": 0.0079
+    },
+    {
+      "feature": "furnishing",
+      "importance": 0.0078
+    },
+    {
+      "feature": "metro_distance_km",
+      "importance": 0.0047
+    },
+    {
+      "feature": "rera_registered",
+      "importance": 0.0025
+    },
+    {
+      "feature": "listing_month",
+      "importance": 0.0022
+    },
+    {
+      "feature": "parking",
+      "importance": 0.0008
+    },
+    {
+      "feature": "floor",
+      "importance": 0.0004
+    },
+    {
+      "feature": "total_floors",
+      "importance": 0.0001
+    },
+    {
+      "feature": "area_sqft",
+      "importance": 0.0001
+    },
+    {
+      "feature": "is_new_build",
+      "importance": 0.0
+    },
+    {
+      "feature": "bhk",
+      "importance": 0.0
+    },
+    {
+      "feature": "area_per_room",
+      "importance": 0.0
+    },
+    {
+      "feature": "bathrooms",
+      "importance": 0.0
+    },
+    {
+      "feature": "floor_ratio",
+      "importance": 0.0
+    }
+  ],
+  "localities": [
+    "Alambagh",
+    "Aliganj",
+    "Ashiana",
+    "Chinhat",
+    "Faizabad Road",
+    "Gomti Nagar",
+    "Gomti Nagar Extension",
+    "Hazratganj",
+    "Indira Nagar",
+    "Jankipuram",
+    "Kanpur Road",
+    "Mahanagar",
+    "Raebareli Road",
+    "Rajajipuram",
+    "Sultanpur Road",
+    "Sushant Golf City",
+    "Vibhuti Khand",
+    "Vrindavan Yojana"
+  ],
+  "locality_zone": {
+    "Alambagh": "South",
+    "Aliganj": "North",
+    "Ashiana": "South",
+    "Chinhat": "East",
+    "Faizabad Road": "East",
+    "Gomti Nagar": "East",
+    "Gomti Nagar Extension": "East",
+    "Hazratganj": "Central",
+    "Indira Nagar": "East",
+    "Jankipuram": "North",
+    "Kanpur Road": "South-West",
+    "Mahanagar": "North",
+    "Raebareli Road": "South",
+    "Rajajipuram": "West",
+    "Sultanpur Road": "South-East",
+    "Sushant Golf City": "South",
+    "Vibhuti Khand": "East",
+    "Vrindavan Yojana": "South"
+  },
+  "locality_median_ppsf": {
+    "Alambagh": 6952,
+    "Aliganj": 8122,
+    "Ashiana": 6243,
+    "Chinhat": 4525,
+    "Faizabad Road": 5836,
+    "Gomti Nagar": 10196,
+    "Gomti Nagar Extension": 8246,
+    "Hazratganj": 13858,
+    "Indira Nagar": 8652,
+    "Jankipuram": 5664,
+    "Kanpur Road": 5750,
+    "Mahanagar": 9918,
+    "Raebareli Road": 4819,
+    "Rajajipuram": 6372,
+    "Sultanpur Road": 5084,
+    "Sushant Golf City": 7082,
+    "Vibhuti Khand": 10822,
+    "Vrindavan Yojana": 5974
+  }
+}
