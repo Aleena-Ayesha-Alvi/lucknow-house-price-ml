@@ -1,8 +1,8 @@
-# Lucknow House Price Predictor
+# Lucknow Property Valuation Engine
 
 An end-to-end machine-learning project that estimates residential property prices in Lucknow. It covers data cleaning, feature engineering, model comparison with cross-validation, prediction intervals, per-prediction what-if analysis and an optional LLM explanation (Gemini), all served through a Streamlit app.
 
-**Live demo:** https://lucknow-house-price-aleena.streamlit.app/
+**Live demo:** https://lucknow-property-valuation.streamlit.app/
 
 > **Data disclaimer:** the dataset is **synthetic**. `data/generate_data.py` generates it from hand-set, approximate locality rates and deliberately injects data-quality problems. It is for demonstration only. It is not real market data, and the app is not a valuation tool.
 

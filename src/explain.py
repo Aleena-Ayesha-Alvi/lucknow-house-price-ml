@@ -27,7 +27,7 @@ def rule_based(facts: str) -> str:
     )
 
 
-def gemini(facts: str, api_key: str, model: str = "gemini-2.5-flash", timeout: int = 20) -> str:
+def gemini(facts: str, api_key: str, model: str = "gemini-3.5-flash-lite", timeout: int = 20) -> str:
     prompt = (
         "You are a careful real-estate analyst. Using ONLY the facts below, explain this price estimate to a home buyer "
         "in under 140 words: what drives it, whether it looks high or low for the locality, and one thing to check before buying. "
